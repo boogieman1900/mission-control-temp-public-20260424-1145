@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mission Control — Temporary Public View</title>
+  <style>
+    :root { --bg:#0b1020; --surface:#141a2a; --gold:#f5c842; --text:#e8e8f0; }
+    html, body { margin:0; padding:0; height:100%; font-family: Arial, Helvetica, sans-serif; background: #0b1020; color: var(--text); }
+    .wrap { max-width: 960px; margin: 40px auto; padding: 0 16px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    p.lead { color: #c9c9e6; margin: 0 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .tile { background: #1b2540; border: 1px solid #2a2f64; border-radius: 10px; padding: 12px; }
+    .tile h3 { font-size: 12px; margin: 0 0 6px; text-transform: uppercase; color: #b7c3e1; }
+    .tile .val { font-size: 22px; font-weight: 700; }
+    .tile .sub { font-size: 11px; color: #9fb0d6; }
+    .foot { margin-top: 14px; font-size: 12px; color: #a9a9c8; }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Mission Control — Temporary Public View</h1>
+    <p class="lead">Public-facing status surface while private systems recover. This is not a substitute for the internal dashboard.</p>
+
+    <div class="grid" aria-label="system-status-grid">
+      <div class="tile">
+        <h3>Gateway</h3>
+        <div class="val">Online</div>
+        <div class="sub">latency ~12ms</div>
+      </div>
+      <div class="tile">
+        <h3>Forge (CTO)</h3>
+        <div class="val">Recovery</div>
+        <div class="sub">auth token issue; ACP fallback active</div>
+      </div>
+      <div class="tile">
+        <h3>HeyGen</h3>
+        <div class="val">Ready</div>
+        <div class="sub">video pipeline available</div>
+      </div>
+      <div class="tile">
+        <h3>Wistia</h3>
+        <div class="val">Ready</div>
+        <div class="sub">video hosting available</div>
+      </div>
+      <div class="tile">
+        <h3>GitHub Pages</h3>
+        <div class="val">Deployed</div>
+        <div class="sub">mission-control mirror</div>
+      </div>
+      <div class="tile">
+        <h3>Domain</h3>
+        <div class="val">mc.openedclaw.ai</div>
+        <div class="sub">public/experimental</div>
+      </div>
+    </div>
+
+    <div class="foot">Last updated: public snapshot</div>
+  </div>
+</body>
+</html>
